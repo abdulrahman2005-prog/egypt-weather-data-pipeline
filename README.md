@@ -40,15 +40,15 @@ Streamlit Dashboard
 
 ## 🛠️ Tech Stack
 
-- **Python** – Data extraction and loading
-- **Open-Meteo API** – Historical weather data source
-- **Apache Airflow** – Workflow orchestration
-- **Snowflake** – Cloud data warehouse
-- **dbt** – Data transformation and testing
-- **SQL** – Data modeling and analytical queries
-- **Streamlit** – Interactive data visualization
-- **Docker & Astro CLI** – Local Airflow development environment
-- **Git & GitHub** – Version control
+- Python – Data extraction and loading
+- Open-Meteo API – Historical weather data source
+- Apache Airflow – Workflow orchestration
+- Snowflake – Cloud data warehouse
+- dbt – Data transformation and testing
+- SQL – Data modeling and analytical queries
+- Streamlit – Interactive data visualization
+- Docker & Astro CLI – Local Airflow development environment
+- Git & GitHub – Version control
 
 ## ⚙️ Pipeline Workflow
 
@@ -72,7 +72,7 @@ The Python loading script:
 - Reads the extracted CSV file
 - Connects to Snowflake
 - Loads data into a staging table
-- Uses a SQL `MERGE` operation to update existing records and insert new records
+- Uses a SQL MERGE operation to update existing records and insert new records
 
 ### 3. Data Transformation
 
@@ -91,13 +91,13 @@ Apache Airflow orchestrates the pipeline through the DAG:
 
 `egypt_weather_pipeline`
 
-The workflow runs daily at **6:00 AM Cairo time**.
+The workflow runs daily at 6:00 AM Cairo time.
 
 The task sequence is:
 
-1. `extract_weather`
-2. `load_to_snowflake`
-3. `run_dbt`
+- `extract_weather`
+- `load_to_snowflake`
+- `run_dbt`
 
 ### 5. Dashboard
 
@@ -160,9 +160,7 @@ Configure your Snowflake connection and required environment variables locally.
 
 The Snowflake password is read from the environment variable:
 
-```text
-SNOWFLAKE_PASSWORD
-```
+`SNOWFLAKE_PASSWORD`
 
 Do not commit passwords, tokens, `.env` files, or personal credential files to GitHub.
 
@@ -191,6 +189,8 @@ In the Airflow UI:
 ## 📊 Dashboard
 
 The project includes a Streamlit dashboard that reads analytical data from Snowflake.
+
+**Live Dashboard:** [Cairo Weather Insights](https://cairo-weather-insights.streamlit.app/)
 
 To run the dashboard locally, install its required dependencies and launch the app:
 
@@ -227,7 +227,7 @@ This project was built to practice and demonstrate:
 
 ## 👨‍💻 Author
 
-**Abdulrahman**
+Abdulrahman
 
 Computer Science Student | Aspiring Data Engineer
 
