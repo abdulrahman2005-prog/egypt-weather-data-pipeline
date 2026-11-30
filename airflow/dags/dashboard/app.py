@@ -199,7 +199,7 @@ def get_snowflake_connection():
         warehouse="WEATHER_WH",
         database="EGYPT_WEATHER_DB",
         schema="RAW",
-        role="ACCOUNTADMIN",
+        role=st.secrets["snowflake"]["role"],
     )
 
 
