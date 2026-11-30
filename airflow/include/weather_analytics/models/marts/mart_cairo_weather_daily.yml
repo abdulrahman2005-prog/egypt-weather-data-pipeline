@@ -1,0 +1,36 @@
+version: 2
+
+models:
+  - name: mart_cairo_weather_daily
+    description: "Daily weather summary for Cairo"
+
+    columns:
+      - name: weather_day
+        description: "Date of the weather measurements"
+        data_tests:
+          - not_null
+          - unique
+
+      - name: avg_temperature
+        data_tests:
+          - not_null
+
+      - name: min_temperature
+        data_tests:
+          - not_null
+
+      - name: max_temperature
+        data_tests:
+          - not_null
+
+      - name: avg_humidity
+        data_tests:
+          - not_null
+
+      - name: total_rain
+        data_tests:
+          - not_null
+
+      - name: avg_wind_speed
+        data_tests:
+          - not_null

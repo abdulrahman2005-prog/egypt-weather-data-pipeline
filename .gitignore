@@ -1,0 +1,33 @@
+# Secrets
+.env
+.env.*
+!.env.example
+**/secrets.toml
+**/profiles.yml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dashboard-env/
+dbt-env/
+
+# Airflow
+airflow/logs/
+airflow/.astro/
+
+# dbt
+weather_analytics/target/
+weather_analytics/logs/
+weather_analytics/.cache/
+
+# Local data
+data/raw/
+*.sqlite
+*.sqlite3
+
+logs/
+airflow/data/raw/
+
+**/.user.yml

@@ -1,0 +1,25 @@
+version: 2
+
+models:
+  - name: stg_cairo_weather
+    columns:
+      - name: weather_date
+        data_tests:
+          - not_null
+          - unique
+
+      - name: temperature
+        data_tests:
+          - not_null
+
+      - name: humidity
+        data_tests:
+          - not_null
+
+      - name: rain
+        data_tests:
+          - not_null
+
+      - name: wind_speed
+        data_tests:
+          - not_null

@@ -1,0 +1,7 @@
+SELECT
+    DATE AS weather_date,
+    TEMPERATURE_2M AS temperature,
+    RELATIVE_HUMIDITY_2M AS humidity,
+    RAIN AS rain,
+    WIND_SPEED_10M AS wind_speed
+FROM EGYPT_WEATHER_DB.RAW.CAIRO_WEATHER
